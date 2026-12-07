@@ -15,8 +15,15 @@ Bytes from_hex(const string& s) {
     return ans;
 }
 
+Bytes from_string(const string& s) {
+    return Bytes(s.begin(), s.end());
+}
+
 int main(int argc, char** argv) {
-    Bytes magic = from_hex(argc > 1 ? argv[1] : "46555a5a");
+    //get magic as argument
+    Bytes magic;
+    if (argc > 2 && string(argv[1]) == "-hex") magic = from_hex(argv[2]);
+    else magic = from_string((argc > 1) ? argv[1] : "FUZZ");
 
     //read bytes
     Bytes input((istreambuf_iterator<char>(cin)), istreambuf_iterator<char>());
