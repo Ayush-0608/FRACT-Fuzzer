@@ -19,7 +19,7 @@ clang++ -std=c++17 -O2 simple_mutation.cpp -o simple_fuzzer
 ### Run the target on its own
 ```bash
 printf '' | ./target [magic=FUZZ]
-printf '' | ./target -hex
+printf '' | ./target -hex <magic_hex>
 ```
 
 ### Run the fuzzer
