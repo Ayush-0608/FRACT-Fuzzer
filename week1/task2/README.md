@@ -1,6 +1,6 @@
 # Week 1 – Task 2: Simple Mutation Fuzzer
 
-A basic mutation-based fuzzer and a target program that only "crashes" when it receives a specific magic string.
+A basic mutation-based fuzzer and a target program that only crashes when it receives a specific magic string.
 
 ## Build
 
@@ -44,9 +44,9 @@ printf '' | ./target -hex <magic_hex>
 
 | Magic | Timeout (s) | Success | Mean time (s) | Mean executions |
 | :---: | :---------: | :-----: | ------------: | --------------: |
-| `F`   | 5           | 10/10   | 1.33          | 1,512           |
-| `FU`  | 300         | 3/5     | 188.93        | 214,536         |
-| `FUZ` | 300         | 0/3     | 300.00        | 324,815         |
+| `F`   | 5           | 10/10   | 1.33          | 1512           |
+| `FU`  | 300         | 3/5     | 188.93        | 214536         |
+| `FUZ` | 300         | 0/3     | 300.00        | 324815         |
 
 ## Observations
 

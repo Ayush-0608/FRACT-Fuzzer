@@ -1,2 +1,13 @@
-week1/target
-week1/simple_fuzzer
+week1/task2/target
+week1/task2/simple_fuzzer
+week1/task3/target
+week1/task3/coverage_fuzzer
+week1/task4/a.out
+week1/task5/bin
+week1/task5/work
+week1/task5/crashes
+week1/task5/results.csv
+week1/task6/bin
+week1/task6/work
+week1/task6/results.csv
+week1/task6/crashes
